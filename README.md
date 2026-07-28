@@ -50,3 +50,8 @@
 * **Загальна кількість покупок:** 4 745
 * **Конверсія в покупку:** 1,34%
 * **Аналізований період:** Листопад 2020 – Січень 2021
+
+# 🛒 E-Commerce Conversion & Marketing Analytics Dashboard
+
+🔗 **[Подивитися інтерактивний дашборд у Tableau Public](https://public.tableau.com/views/_17836837896180/sheet7?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**  
+💻 **[Переглянути SQL-скрипти BigQuery у репозиторії](https://console.cloud.google.com/bigquery?sq=183648442133:6a529f6573b4494daaeefd8b8500a741)** 
